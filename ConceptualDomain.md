@@ -1,125 +1,238 @@
 # CLINICAL
 ---
 
-## v3 Code System AdministrativeGender
+## HL7 v3 Code System AdministrativeGender
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| M | Male | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Sexe | Sexe | Sexe du patient |
-| F | Female | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Sexe | Sexe | Sexe du patient |
-| UN | Undifferentiated | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Sexe | Sexe | Sexe du patient |
+| M | Male | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [HL7 v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Gender | Sexe | Sexe du patient |
+| F | Female | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [HL7 v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Gender | Sexe | Sexe du patient |
+| UN | Undifferentiated | FHIR (HL7) v3 | http://hl7.org/fhir/v3/AdministrativeGender/index.html | [HL7 v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-administrativegender) | Enumerated | String | C2 | Patient | Gender | Sexe | Sexe du patient |
+
+## HL7 v3 Code System Race
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| 1002-5 | American Indian or Alaska Native | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 1004-1 | American Indian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2028-9 | Asian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2029-7 | Asian Indian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2030-5 | Bangladeshi | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2031-3 | Bhutanese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2032-1 | Burmese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2033-9 | Cambodian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2034-7 | Chinese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2035-4 | Taiwanese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2036-2 | Filipino | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2037-0 | Hmong | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2038-8 | Indonesian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2039-6 | Japanese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2040-4 | Korean | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2041-2 | Laotian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2042-0 | Malaysian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2043-8 | Okinawan | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2044-6 | Pakistani | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2045-3 | Sri Lankan | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2046-1 | Thai | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2047-9 | Vietnamese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2048-7 | Iwo Jiman | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2049-5 | Maldivian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2050-3 | Nepalese | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2051-1 | Singaporean | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2052-9 | Madagascar | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2054-5 | Black or African American | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2056-0 | Black | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2058-6 | African American | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2060-2 | African | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2067-7 | Bahamian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2068-5 | Barbadian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2069-3 | Dominican | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2070-1 | Dominica Islander | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2071-9 | Haitian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2072-7 | Jamaican | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2073-5 | Tobagoan | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2074-3 | Trinidadian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2075-0 | West Indian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2076-8 | Native Hawaiian or Other Pacific Islander | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2078-4 | Polynesian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2085-9 | Micronesian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2100-6 | Melanesian | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2500-7 | Other Pacific Islander | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2106-3 | White | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2108-9 | European | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2118-8 | Middle Eastern or North African | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+| 2129-5 | Arab | FHIR (HL7) v3 | https://www.hl7.org/fhir/v3/Race/index.html | [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
 
 ## UMLS:C0007465
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| UMLS:C0277589 | Death of unknown cause | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0277589;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C6 | Patient | Cause du décès | Cause du décès | Descriptif de la cause de décès du patient |
-| UMLS:C1707251 | Other cancer | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C1707251;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C6 | Patient | Cause du décès | Cause du décès | Descriptif de la cause de décès du patient |
-| UMLS:C3262234 | Other cause | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C3262234;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C6 | Patient | Cause du décès | Cause du décès | Descriptif de la cause de décès du patient |
-| UMLS:C0679861 | Complications of treatment | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0679861;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C6 | Patient | Cause du décès | Cause du décès | Descriptif de la cause de décès du patient |
-| UMLS:C0027651 | Neoplasm | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0027651;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C6 | Patient | Cause du décès | Cause du décès | Descriptif de la cause de décès du patient |
+| UMLS:C0277589 | Death of unknown cause | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0277589;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C7 | Patient | CauseOfDeath | Cause du décès | Descriptif de la cause de décès du patient |
+| UMLS:C1707251 | Other cancer | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C1707251;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C7 | Patient | CauseOfDeath | Cause du décès | Descriptif de la cause de décès du patient |
+| UMLS:C3262234 | Other cause | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C3262234;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C7 | Patient | CauseOfDeath | Cause du décès | Descriptif de la cause de décès du patient |
+| UMLS:C0679861 | Complications of treatment | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0679861;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C7 | Patient | CauseOfDeath | Cause du décès | Descriptif de la cause de décès du patient |
+| UMLS:C0027651 | Neoplasm | UMLS | https://uts.nlm.nih.gov/metathesaurus.html#C0027651;0;1;CUI;2016AA;EXACT_MATCH;CUI;*; | [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465) | Enumerated | String | C7 | Patient | CauseOfDeath | Cause du décès | Descriptif de la cause de décès du patient |
 
 ## ICD-10
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | ICD-10 | http://apps.who.int/classifications/icd10/browse/2016/en | [ICD-10](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#icd-10) | Enumerated | String | C9 | Pathologie associée | Code | Code | Code international de la pathologie associée (hors autre cancer). |
+| ICD-10 | cf. ICD-10 | ICD-10 | http://apps.who.int/classifications/icd10/browse/2016/en | [ICD-10](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#icd-10) | Enumerated | String | C13 | RelatedPathology | PathologyCode | Code | Code international de la pathologie associée (hors autre cancer). |
 
 ## CIM-O-3 Topo
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | CIM-O-3 Topo |  | [CIM-O-3 Topo](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-topo) | Enumerated | String | C13 | Antécédent carcinologique personnel ou familial | Code Localisation | Code Localisation | Code international de la localisation de l'antécédent carcinologique |
+| ICD-O-3-TOPO | cf. ICD-O-3-TOPO | CIM-O-3 Topo |  | [CIM-O-3 Topo](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-topo) | Enumerated | String | C17 | CancerHistory | TopographyCode | Code Localisation | Code international de la localisation de l'antécédent carcinologique |
 
 ## CIM-O-3 Morpho
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | CIM-O-3 Morpho |  | [CIM-O-3 Morpho](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-morpho) | Enumerated | String | C14 | Antécédent carcinologique personnel ou familial | Code Morphologie / Lésion | Code Morphologie / Lésion | Code international de la lésion / type histologique / morphologie de l'antécédent carcinologique |
+| ICD-O-3-MORPHO | cf. ICD-O-3-MORPHO | CIM-O-3 Morpho |  | [CIM-O-3 Morpho](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-morpho) | Enumerated | String | C18 | CancerHistory | MorphologyCode | Code Morphologie / Lésion | Code international de la lésion / type histologique / morphologie de l'antécédent carcinologique |
 
-## EventType
+## OSIRIS:CancerHistoryType
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| UMLS:C2939419 | Secondary Neoplasm | UMLS |  | [EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#eventtype) | Enumerated | String | C15 | Evénement tumoral | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
-| UMLS:C0521158 | Recurrent tumor | UMLS |  | [EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#eventtype) | Enumerated | String | C15 | Evénement tumoral | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
-| UMLS:C0677930 | primary tumor | UMLS |  | [EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#eventtype) | Enumerated | String | C15 | Evénement tumoral | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
+| OSIRIS:C19-1 | Individual | OSIRIS |  | [OSIRIS:CancerHistoryType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriscancerhistorytype) | Enumerated | String | C19 | CancerHistory | Type | Type | Type d'antécédent (Personnel ou Familial) |
+| OSIRIS:C19-2 | Family | OSIRIS |  | [OSIRIS:CancerHistoryType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriscancerhistorytype) | Enumerated | String | C19 | CancerHistory | Type | Type | Type d'antécédent (Personnel ou Familial) |
+
+## OSIRIS:EventType
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| ?? | Neoplasm | UMLS |  | [OSIRIS:EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriseventtype) | Enumerated | String | C20 | TumorPathologyEvent | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
+| UMLS:C2939419 | Secondary Neoplasm | UMLS |  | [OSIRIS:EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriseventtype) | Enumerated | String | C20 | TumorPathologyEvent | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
+| UMLS:C0521158 | Recurrent tumor | UMLS |  | [OSIRIS:EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriseventtype) | Enumerated | String | C20 | TumorPathologyEvent | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
+| UMLS:C0677930 | primary tumor | UMLS |  | [OSIRIS:EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriseventtype) | Enumerated | String | C20 | TumorPathologyEvent | Type | Type | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
 
 ## OMS
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| 0 | activité normale sans restriction | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C17 | Evénement tumoral |  | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
-| 1 | restreint pour des activités physiques importantes, mais patient ambulant et capable de fournir un travail léger | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C17 | Evénement tumoral |  | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
-| 2 | ambulant et capable de se prendre en charge, mais incapable de fournir un travail et alité pendant moins de 50 % de son temps | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C17 | Evénement tumoral |  | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
-| 3 | capacité de prise en charge propre beaucoup plus limitée. Passe plus de 50 % de son temps au lit ou dans une chaise. | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C17 | Evénement tumoral |  | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
-| 4 | complètement grabataire. Incapable de se prendre en charge. Le patient reste totalement confiné au lit ou dans une chaise. | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C17 | Evénement tumoral |  | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
+| 0 | activité normale sans restriction | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C22 | TumorPathologyEvent | PerformanceStatus | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
+| 1 | restreint pour des activités physiques importantes, mais patient ambulant et capable de fournir un travail léger | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C22 | TumorPathologyEvent | PerformanceStatus | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
+| 2 | ambulant et capable de se prendre en charge, mais incapable de fournir un travail et alité pendant moins de 50 % de son temps | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C22 | TumorPathologyEvent | PerformanceStatus | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
+| 3 | capacité de prise en charge propre beaucoup plus limitée. Passe plus de 50 % de son temps au lit ou dans une chaise. | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C22 | TumorPathologyEvent | PerformanceStatus | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
+| 4 | complètement grabataire. Incapable de se prendre en charge. Le patient reste totalement confiné au lit ou dans une chaise. | OMS |  | [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms) | Enumerated | String | C22 | TumorPathologyEvent | PerformanceStatus | Echelle d'autonomie / Performance status | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
 
 ## G8
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  |  |  | [G8](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#g8) | nonEnumerated | Integer | C18 | Evénement tumoral |  | Outil de dépistage G8 | outil d'évaluation de l'état général des patients âgés ayant un cancer |
+|  |  |  |  | [G8](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#g8) | nonEnumerated | Integer | C23 | TumorPathologyEvent | G8 | Outil de dépistage G8 | outil d'évaluation de l'état général des patients âgés ayant un cancer |
 
-## TNMType
-
-| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
-| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| c | Clinique |  |  | [TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#tnmtype) | Enumerated | String | C23 | Evénement tumoral |  | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
-| p | Pathologique |  |  | [TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#tnmtype) | Enumerated | String | C23 | Evénement tumoral |  | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
-| y | Après traitement neoadjuvant |  |  | [TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#tnmtype) | Enumerated | String | C23 | Evénement tumoral |  | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
-| u | Radiologique |  |  | [TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#tnmtype) | Enumerated | String | C23 | Evénement tumoral |  | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
-
-## laterality
+## OSIRIS:T_TNM
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| UMLS:C0238767 | Bilateral | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
-| UMLS:C0205091 | Left | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
-| UMLS:C2939193 | Median (qualifier value) | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
-| UMLS:C1272460 | Not Applicable | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
-| UMLS:C0205090 | Right | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
-| UMLS:C0439673 | Unknown | UMLS |  | [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality) | Enumerated | String | C27 | Evénement tumoral |  | Latéralité | Latéralité de la localisation (si elle existe) |
+| Tx | Tx |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T0 | T0 |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T1 | T1 |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T1a | T1a |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T1b | T1b |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T1c | T1c |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T2 | T2 |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T3 | T3 |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T4 | T4 |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T4a | T4a |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T4b | T4b |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T4c | T4c |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+| T4d | T4d |  |  | [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm) | Enumerated | String | C24 | TumorPathologyEvent | T | T | Taille de la tumeur, propagation sur le site de la tumeur primitive |
+
+## OSIRIS:N_TNM
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| Nx | Nx |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+| N0 | N0 |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+| N1mi | N1mi |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+| N1 | N1 |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+| N2 | N2 |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+| N3 | N3 |  |  | [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm) | Enumerated | String | C25 | TumorPathologyEvent | N | N | Propagation au niveau ganglionnaire |
+
+## OSIRIS:M_TNM
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| Mx | Mx |  |  | [OSIRIS:M_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirism_tnm) | Enumerated | String | C26 | TumorPathologyEvent | M | M | Propagation à distance, présence de métastases |
+| M0 | M0 |  |  | [OSIRIS:M_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirism_tnm) | Enumerated | String | C26 | TumorPathologyEvent | M | M | Propagation à distance, présence de métastases |
+| M1 | M1 |  |  | [OSIRIS:M_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirism_tnm) | Enumerated | String | C26 | TumorPathologyEvent | M | M | Propagation à distance, présence de métastases |
+
+## OSIRIS:TNMVersion
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| UICC TNM Classification 7th edition | UICC TNM Classification 7th edition |  |  | [OSIRIS:TNMVersion](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmversion) | Enumerated | String | C27 | TumorPathologyEvent | TNMVersion | Version du TNM | Version de la classification TNM |
+
+## OSIRIS:TNMType
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| c | Clinique |  |  | [OSIRIS:TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmtype) | Enumerated | String | C28 | TumorPathologyEvent | TNMType | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
+| p | Pathologique |  |  | [OSIRIS:TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmtype) | Enumerated | String | C28 | TumorPathologyEvent | TNMType | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
+| y | Après traitement neoadjuvant |  |  | [OSIRIS:TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmtype) | Enumerated | String | C28 | TumorPathologyEvent | TNMType | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
+| u | Radiologique |  |  | [OSIRIS:TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmtype) | Enumerated | String | C28 | TumorPathologyEvent | TNMType | Type de TNM | Type de TNM (clinique, Pathologique, etc…) |
+
+## OSIRIS:Laterality
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| UMLS:C0238767 | Bilateral | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+| UMLS:C0205091 | Left | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+| UMLS:C2939193 | Median (qualifier value) | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+| UMLS:C1272460 | Not Applicable | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+| UMLS:C0205090 | Right | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+| UMLS:C0439673 | Unknown | UMLS |  | [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality) | Enumerated | String | C36 | TumorPathologyEvent | Laterality | Latéralité | Latéralité de la localisation (si elle existe) |
+
+## OSIRIS:TreatmentType
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| UMLS:C3665472 | Chemotherapy | UMLS |  | [OSIRIS:TreatmentType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristreatmenttype) | Enumerated | String | C41 | Treatment | Type | Type | Type de traitement |
+| UMLS:C0279025 | Hormone Therapy | UMLS |  | [OSIRIS:TreatmentType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristreatmenttype) | Enumerated | String | C41 | Treatment | Type | Type | Type de traitement |
+| UMLS:C1522449 | Therapeutic radiology procedure | UMLS |  | [OSIRIS:TreatmentType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristreatmenttype) | Enumerated | String | C41 | Treatment | Type | Type | Type de traitement |
+| UMLS:C0728940 | Excision | UMLS |  | [OSIRIS:TreatmentType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristreatmenttype) | Enumerated | String | C41 | Treatment | Type | Type | Type de traitement |
 
 ## CCAM
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | CCAM |  | [CCAM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#ccam) | Enumerated | String | C28 | Traitement |  | Acte | Code CCAM de l'acte |
+|  |  | CCAM |  | [CCAM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#ccam) | Enumerated | String | C42 | Treatment | ActivityCode | Acte | Code CCAM de l'acte |
+
+## OSIRIS:SurgeryResection
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+| R0 | Marges macroscopiquement et microscopiquement saines |  |  | [OSIRIS:SurgeryResection](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirissurgeryresection) | Enumerated | String | C46 | Treatment (Type=Surgery) | ResectionQuality | Qualité de la résection (anapath) | Qualité de la résection (anapath) |
+| R1 | Marges macroscopiquement saines mais microscopiquement envahies |  |  | [OSIRIS:SurgeryResection](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirissurgeryresection) | Enumerated | String | C46 | Treatment (Type=Surgery) | ResectionQuality | Qualité de la résection (anapath) | Qualité de la résection (anapath) |
+| R2 | Marges macroscopiquement et microscopiquement envahies |  |  | [OSIRIS:SurgeryResection](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirissurgeryresection) | Enumerated | String | C46 | Treatment (Type=Surgery) | ResectionQuality | Qualité de la résection (anapath) | Qualité de la résection (anapath) |
 
 ## ATC 5e niveau
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | ATC 5e niveau |  | [ATC 5e niveau](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#atc-5e-niveau) | Enumerated | String | C36 | Molécule Administrée |  | Code molécule | Code de la classification thérapeutique |
-
-## MIABIS-40
-
-| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
-| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | MIABIS-40 |  | [MIABIS-40](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-40) | nonEnumerated | String | C37 | Echantillon biologique |  | Id du prélèvement | Identifiant du prélèvement (père) dans le centre |
+|  |  | ATC 5e niveau |  | [ATC 5e niveau](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#atc-5e-niveau) | Enumerated | String | C51 | Drug | Code | Code molécule | Code de la classification thérapeutique |
+|  |  | ATC 5e niveau |  | [ATC 5e niveau](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#atc-5e-niveau) | Enumerated | String | C52 | Drug | DrugName | Nom de la molécule | Nom de la molécule |
 
 ## MIABIS-39
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | MIABIS-39 |  | [MIABIS-39](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-39) | nonEnumerated | String | C38 | Echantillon biologique |  | Id de l'échantillon | Identifiant de l'échantillon dérivé (ADN, ARN, protéine,...) |
+|  |  | MIABIS-40 |  | [MIABIS-39](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-39) | nonEnumerated | String | C53 | BiologicalSample | SampleId | Id unique de l'échantillon | Identifiant du prélèvement (père) dans le centre |
+
+## MIABIS-40
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
+|  |  | MIABIS-39 |  | [MIABIS-40](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-40) | nonEnumerated | String | C54 | BiologicalSample | ParentSampleId | Identifiant unique de l'échantillon parent | Identifiant de l'échantillon dérivé (ADN, ARN, protéine,...) |
 
 ## MIABIS-43
 
 | ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-|  |  | MIABIS-43 |  | [MIABIS-43](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-43) | nonEnumerated | Date | C39 | Echantillon biologique |  | Date du prélèvement | Date du prélèvement |
-
-## 1000Genome
-
-| ValueMeaning | LabelValueMeaning | Referentiel | url | ConceptualDomain | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
-| ------------ | ----------------- | ----------- | --- | ---------------- | -------------------- | ---------------------- | -------------------- | ----------- | -------------- | ------------------ | --------------------- |
-| EAS | East Asian | 1000Genome | http://www.1000genomes.org/category/population/ | [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
-| EUR | European | 1000Genome | http://www.1000genomes.org/category/population/ | [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
-| AFR  | African | 1000Genome | http://www.1000genomes.org/category/population/ | [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
-| AMR | Ad Mixed American | 1000Genome | http://www.1000genomes.org/category/population/ | [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
-| SAS | South Asian | 1000Genome | http://www.1000genomes.org/category/population/ | [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome) | Enumerated | String | C3 | Patient | Ethnicity | Ethnicité | Origine ethnique du patient |
+|  |  | MIABIS-43 |  | [MIABIS-43](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-43) | nonEnumerated | Date | C56 | BiologicalSample | CollectDate | Date du prélèvement | Date du prélèvement |
 
 # OMIC
 ---

@@ -48,22 +48,29 @@
 ## CLINICAL
 ---
 
-* [v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#v3-code-system-administrativegender)
+* [HL7 v3 Code System AdministrativeGender](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-administrativegender)
+* [HL7 v3 Code System Race](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#hl7-v3-code-system-race)
 * [UMLS:C0007465](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#umlsc0007465)
 * [ICD-10](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#icd-10)
 * [CIM-O-3 Topo](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-topo)
 * [CIM-O-3 Morpho](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#cim-o-3-morpho)
-* [EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#eventtype)
+* [OSIRIS:CancerHistoryType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriscancerhistorytype)
+* [OSIRIS:EventType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiriseventtype)
 * [OMS](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#oms)
 * [G8](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#g8)
-* [TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#tnmtype)
-* [laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#laterality)
+* [OSIRIS:T_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirist_tnm)
+* [OSIRIS:N_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirisn_tnm)
+* [OSIRIS:M_TNM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirism_tnm)
+* [OSIRIS:TNMVersion](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmversion)
+* [OSIRIS:TNMType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristnmtype)
+* [OSIRIS:Laterality](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirislaterality)
+* [OSIRIS:TreatmentType](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osiristreatmenttype)
 * [CCAM](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#ccam)
+* [OSIRIS:SurgeryResection](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#osirissurgeryresection)
 * [ATC 5e niveau](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#atc-5e-niveau)
-* [MIABIS-40](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-40)
 * [MIABIS-39](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-39)
+* [MIABIS-40](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-40)
 * [MIABIS-43](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#miabis-43)
-* [1000Genome](https://github.com/ylaizet/OSIRIS/wiki/ConceptualDomain#1000genome)
 
 ## OMIC
 ---
