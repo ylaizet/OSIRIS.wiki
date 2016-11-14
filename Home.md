@@ -9,6 +9,8 @@ Detailed part of the wiki manually produced.
 ---
 
 * [Patient](https://github.com/ylaizet/OSIRIS/wiki/DataElementConcept#patient)
+* [Patient relative link slash](/DataElementConcept#patient)
+* [Patient relative link](DataElementConcept#patient)
 * [Consent](https://github.com/ylaizet/OSIRIS/wiki/DataElementConcept#consent)
 * [RelatedPathology](https://github.com/ylaizet/OSIRIS/wiki/DataElementConcept#relatedpathology)
 * [CancerHistory](https://github.com/ylaizet/OSIRIS/wiki/DataElementConcept#cancerhistory)
