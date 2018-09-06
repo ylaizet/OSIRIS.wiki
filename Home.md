@@ -5,7 +5,8 @@
 | Property                                | Definition EN                                                                                                        |
 |:----------------------------------------|:---------------------------------------------------------------------------------------------------------------------|
 | [Id]()                                  | Patient ID in the center providing the information                                                                   |
-| [Gender](FHIR:AdministrativeGender)     | Gender of the patient                                                                                                |
+| [Gender](FHIRAdministrativeGender)     | Gender of the patient                                                                                                |
+| [Gender:](FHIR:AdministrativeGender)     | Gender of the patient                                                                                                |
 | [Ethnicity](FHIR:Race)                  | Ethnicity of the patient                                                                                             |
 | [BirthDate]()                           | Date of birth of the patient                                                                                         |
 | [DeathDate]()                           | Date of death of the patient                                                                                         |
