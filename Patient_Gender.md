@@ -1,6 +1,6 @@
-# FHIR:AdministrativeGender
+# Patient_Gender
 
-## Concept
+## Data Element Concept
 
 | Attribute               | Value                 |
 |:------------------------|:----------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_Gender        |
 | ObjectPropertyLabelEN   | Gender                |
 | ObjectPropertyLabelFR   | Sexe du patient       |
-| DataElementConceptDefEN | Sexe du patient       |
-| DataElementConceptDefFR | Gender of the patient |
+| DataElementConceptDefEN | Gender of the patient |
+| DataElementConceptDefFR | Sexe du patient       |
 
 ## Specifications
 
